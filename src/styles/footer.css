@@ -1,0 +1,178 @@
+/* ======================= */
+/* FOOTER STYLES FULL WIDTH */
+/* ======================= */
+
+/* Reset default box-sizing */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.footer {
+  width: 100%;               
+  background: #3f010c;       
+  color: bisque;
+  padding: 40px 0 20px;
+  font-family: Arial, sans-serif;
+}
+
+.footer-container {
+  width: 100%;               
+  max-width: 1200px;         
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  flex-wrap: wrap;
+  padding: 0 20px;           
+}
+
+.footer-left {
+  flex: 2;
+  min-width: 280px;
+  padding: 20px;
+}
+
+.footer-left h3 {
+  font-size: 1.8rem;
+  margin-bottom: 8px;
+}
+
+.footer-left h4 {
+  margin-top: 10px;    
+  margin-bottom: 6px;  
+  font-size: 1.2rem;
+  text-decoration: underline;
+}
+
+.footer-left p {
+  margin-bottom: 5px;  
+  line-height: 1.4;
+  color: bisque; 
+}
+
+.footer-right {
+  flex: 1;
+  min-width: 200px;
+  padding: 20px;
+}
+
+.footer-right h4 {
+  margin-bottom: 8px;  
+  font-size: 1.2rem;
+  text-decoration: underline;
+}
+
+.footer-right ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-right ul li {
+  margin-bottom: 6px;
+}
+
+.footer-right ul li a {
+  color: bisque;
+  text-decoration: none;
+  font-size: 1rem;
+}
+
+.footer-right ul li a:hover {
+  text-decoration: underline;
+}
+
+/* FOOTER BOTTOM */
+.footer-bottom {
+  width: 100%;               
+  text-align: center;      
+  color: bisque;
+  padding: 15px 0;
+  margin: 0;
+  font-size: 1rem;
+}
+
+/* ======================= */
+/* RESPONSIVE STYLES */
+/* ======================= */
+@media (max-width: 850px) {
+  .footer {
+    background: #540211;
+    color: #180105;
+  }
+  .footer-container {
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    padding: 0 15px;
+  }
+
+  .footer-left h3 {
+    font-size: 1.8rem;
+    font-weight: bold;
+    letter-spacing: 3px;
+    color: #020744;
+  }
+  .footer-left h4,
+  .footer-right h4 {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #020744;
+  }
+
+  .footer-left,
+  .footer-right {
+    text-align: center;
+    padding: 10px 0;
+  }
+
+  .footer-right ul {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 18px;
+  }
+}
+
+/* Small mobile phones */
+@media (max-width: 500px) {
+  .footer {
+    padding: 40px 0 20px;
+    background: #180105;
+    color: white;
+  }
+
+  .footer-left h3 {
+    font-size: 1.8rem;
+    font-weight: bold;
+    letter-spacing: 3px;
+    color: #0915cb;
+  }
+
+  .footer-left h4,
+  .footer-right h4 {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: gray;
+  }
+
+  .footer-left p,
+  .footer-right ul li a {
+    font-size: 1.4rem;
+    font-weight: 500;
+    color: gray;
+  }
+
+  .footer-container {
+    padding: 0 10px;
+    color: gray;
+    font-size: 1.3rem;
+  }
+  .footer-bottom {
+    color: gray;
+    font-size: 1.3rem;
+    font-weight: 500;
+  }
+}

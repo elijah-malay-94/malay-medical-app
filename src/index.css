@@ -1,0 +1,119 @@
+@import "./styles/global.css";
+@import "./styles/centerbar.css";
+@import "./styles/hero.css";
+@import "./styles/home.css";
+@import "./styles/about.css";
+@import "./styles/services.css";
+@import "./styles/booking.css";
+@import "./styles/contact.css";
+@import "./styles/footer.css";
+
+/* ======================= */
+/* GLOBAL RESET */
+/* ======================= */
+/* ======================= */
+/* GLOBAL RESET & BASE STYLES */
+/* ======================= */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #a9a3a3;
+  color: #222;
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* ======================= */
+/* BUTTONS */
+/* ======================= */
+.btn {
+  cursor: pointer;
+  border: none;
+  border-radius: 20px;
+  padding: 6px 16px; /* smaller padding */
+  font-size: 0.95rem; /* smaller text */
+  font-weight: 500;
+  background-color: #0088cc;
+  color: #fff;
+  transition: 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #006fa3;
+}
+
+.btn.secondary {
+  background-color: #aaa;
+}
+
+.btn.secondary:hover {
+  background-color: #888;
+}
+
+.btn.full {
+  width: 100%;
+  padding: 10px 16px;
+}
+
+/* ======================= */
+/* SECTIONS & CONTAINER */
+/* ======================= */
+section {
+  padding: 60px 0;
+}
+
+.container {
+  width: 92%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* ======================= */
+/* LINKS HOVER EFFECT */
+/* ======================= */
+a:hover {
+  color: #0088cc;
+}
+
+/* ======================= */
+/* RESPONSIVE TYPOGRAPHY */
+/* ======================= */
+@media (max-width: 992px) {
+  h1 { font-size: 2.5rem; }
+  h2 { font-size: 2rem; }
+  h3 { font-size: 1.4rem; }
+}
+
+@media (max-width: 600px) {
+  h1 { font-size: 2rem; }
+  h2 { font-size: 1.6rem; }
+  h3 { font-size: 1.2rem; }
+  body { font-size: 0.95rem; }
+}
+

@@ -1,0 +1,126 @@
+/* ======================= */
+/* ABOUT SECTION */
+/* ======================= */
+
+.about-section {
+  padding: 60px 0;
+  background: #fff;
+}
+
+.about-content {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  flex-wrap: wrap;
+}
+
+/* Left: Image */
+.about-image {
+  flex: 1;
+  min-width: 250px;
+}
+
+.about-image img {
+  width: 100%;
+  border-radius: 10px;
+  background: #5e0303;
+  object-fit: cover;
+}
+
+/* Right: Text */
+.about-text {
+  flex: 2;
+  min-width: 250px;
+}
+
+.about-text h2 {
+  font-size: 2rem;
+  color: maroon;
+  letter-spacing: 4px;
+  text-shadow:
+    1px 1px 0 white,
+    1px -1px 0 white,
+    -2px 1px 0 #030c62;
+  text-transform: uppercase;
+  margin-bottom: 5px; 
+}
+
+.underline {
+  text-decoration: underline;
+}
+
+.social-icons {
+  margin: 10px 0; /* reduced from 15px */
+}
+
+.social-icons a {
+  margin-right: 10px;
+  color: maroon;
+  font-size: 1.2rem;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  color: #ffd700;
+}
+
+.about-text p {
+  margin: 5px 0;       /* reduced spacing above/below */
+  line-height: 1.5;
+  font-size: 1rem;
+}
+
+.about-text .btn {
+  display: inline-block;
+  margin-top: 10px;   /* small spacing above button */
+  padding: 8px 20px;
+  font-size: 0.95rem;
+  border-radius: 20px;
+  border: none;
+  background-color: #470202;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.about-text .btn:hover {
+  background-color: #a30000;
+}
+
+/* Responsive: stack image on top on small screens */
+@media (max-width: 850px) {
+
+  .about-section {
+  padding: 60px 0;
+  background: #ccc;
+}
+  .about-content {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .about-text h2 {
+    text-align: center;
+  }
+
+  .social-icons {
+    text-align: center;
+  }
+
+ .about-image img {
+    max-width: 200px; /* reduce image size on small devices */
+    width: 100%;      /* keep responsive */
+  }
+
+  .about-text p {
+    text-align: justify;
+    font-size: 1.2rem;
+    font-weight: 400;
+    color: #000;
+  }
+
+  .about-text .btn {
+    display: block;
+    margin: 10px auto 0 auto; /* centered button with margin top */
+  }
+}
